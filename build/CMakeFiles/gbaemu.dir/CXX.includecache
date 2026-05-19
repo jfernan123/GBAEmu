@@ -1,0 +1,24 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../include/cpu.h
+array
+-
+iostream
+-
+
+/mnt/c/Users/Juan/Desktop/Trolljects/GBAEmu/src/cpu.cpp
+iostream
+-
+array
+-
+
+/mnt/c/Users/Juan/Desktop/Trolljects/GBAEmu/src/main.cpp
+cpu.h
+-
+

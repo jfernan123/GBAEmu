@@ -1,0 +1,3 @@
+/mnt/c/Users/Juan/Desktop/Trolljects/GBAEmu/build/CMakeFiles/rebuild_cache.dir
+/mnt/c/Users/Juan/Desktop/Trolljects/GBAEmu/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/Juan/Desktop/Trolljects/GBAEmu/build/CMakeFiles/gbaemu.dir

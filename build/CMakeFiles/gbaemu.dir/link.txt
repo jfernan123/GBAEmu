@@ -1,0 +1,1 @@
+/usr/bin/c++     CMakeFiles/gbaemu.dir/src/cpu.cpp.o CMakeFiles/gbaemu.dir/src/main.cpp.o  -o bin/gbaemu 
